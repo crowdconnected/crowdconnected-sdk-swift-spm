@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/CrowdConnectedCoreBluetooth.framework/CrowdConnectedCoreBluetooth</key>
 		<data>
-		CWV124ThceRWfXlNr/17Un3V4aI=
+		1/pImOigZ2ir47JBC2ov0uizYyU=
 		</data>
 		<key>ios-arm64/CrowdConnectedCoreBluetooth.framework/Headers/CrowdConnectedCoreBluetooth-Swift.h</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>ios-arm64/CrowdConnectedCoreBluetooth.framework/Modules/CrowdConnectedCoreBluetooth.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		3W8vrTeQMxJil1ddc3ccDIVYfGg=
+		cQtI7nFJ/zUz8e7gY9cYPiSHgrk=
 		</data>
 		<key>ios-arm64/CrowdConnectedCoreBluetooth.framework/Modules/CrowdConnectedCoreBluetooth.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>ios-arm64/CrowdConnectedCoreBluetooth.framework/_CodeSignature/CodeResources</key>
 		<data>
-		+j5AEX9FlKQfoxKxBVdmbLua58E=
+		OF65ySN5+oJLxT6Em6M1K1UI77c=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/CrowdConnectedCoreBluetooth</key>
 		<data>
-		MBsGYoJ4YlbpNtq6ImdIBuWYN2M=
+		CqUBcKkcYesQDW6JWAEKVmcnVZM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/Headers/CrowdConnectedCoreBluetooth-Swift.h</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/Modules/CrowdConnectedCoreBluetooth.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		3W8vrTeQMxJil1ddc3ccDIVYfGg=
+		cQtI7nFJ/zUz8e7gY9cYPiSHgrk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/Modules/CrowdConnectedCoreBluetooth.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/Modules/CrowdConnectedCoreBluetooth.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		3W8vrTeQMxJil1ddc3ccDIVYfGg=
+		cQtI7nFJ/zUz8e7gY9cYPiSHgrk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/Modules/CrowdConnectedCoreBluetooth.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/_CodeSignature/CodeResources</key>
 		<data>
-		RHvAaBvoX39Lp6Yetl3M3BEQwr0=
+		eYSp7+awvdoPxXuZLiPNVL+gNYg=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -115,11 +115,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			CWV124ThceRWfXlNr/17Un3V4aI=
+			1/pImOigZ2ir47JBC2ov0uizYyU=
 			</data>
 			<key>hash2</key>
 			<data>
-			bHwkFjn5HBEve8poL2go5KdrzQplMx/RXgj1HjtU3M8=
+			2ybOkD3/t0RXZozA8NVOGY6bXraWU1iVySWBQvEdLZI=
 			</data>
 		</dict>
 		<key>ios-arm64/CrowdConnectedCoreBluetooth.framework/Headers/CrowdConnectedCoreBluetooth-Swift.h</key>
@@ -159,11 +159,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			3W8vrTeQMxJil1ddc3ccDIVYfGg=
+			cQtI7nFJ/zUz8e7gY9cYPiSHgrk=
 			</data>
 			<key>hash2</key>
 			<data>
-			9SYXjBiS5hajJYqJyo5QA9odcseGVL9CPLfezfeauI4=
+			iRGbkj4ksKXdeqVFmH8K+6KELq9yAnpHqW6PoVE7xvk=
 			</data>
 		</dict>
 		<key>ios-arm64/CrowdConnectedCoreBluetooth.framework/Modules/CrowdConnectedCoreBluetooth.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -225,22 +225,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			+j5AEX9FlKQfoxKxBVdmbLua58E=
+			OF65ySN5+oJLxT6Em6M1K1UI77c=
 			</data>
 			<key>hash2</key>
 			<data>
-			Pi7SRLUGlXlvBrcq69arZjaaArbJIqtHmufaQklL9i0=
+			XDS79NExe8RnNVHsXtcpbsejhsPtKciXxqtK2lV3rLM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/CrowdConnectedCoreBluetooth</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			MBsGYoJ4YlbpNtq6ImdIBuWYN2M=
+			CqUBcKkcYesQDW6JWAEKVmcnVZM=
 			</data>
 			<key>hash2</key>
 			<data>
-			1karEUErBqC2KvTjtMTj2u078i647wdFzLKn6/iLw2k=
+			4muw5+siMkkjFUyw3Eof84BmZDVNBSN4UW82S9K5a6M=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/Headers/CrowdConnectedCoreBluetooth-Swift.h</key>
@@ -280,11 +280,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			3W8vrTeQMxJil1ddc3ccDIVYfGg=
+			cQtI7nFJ/zUz8e7gY9cYPiSHgrk=
 			</data>
 			<key>hash2</key>
 			<data>
-			9SYXjBiS5hajJYqJyo5QA9odcseGVL9CPLfezfeauI4=
+			iRGbkj4ksKXdeqVFmH8K+6KELq9yAnpHqW6PoVE7xvk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/Modules/CrowdConnectedCoreBluetooth.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -324,11 +324,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			3W8vrTeQMxJil1ddc3ccDIVYfGg=
+			cQtI7nFJ/zUz8e7gY9cYPiSHgrk=
 			</data>
 			<key>hash2</key>
 			<data>
-			9SYXjBiS5hajJYqJyo5QA9odcseGVL9CPLfezfeauI4=
+			iRGbkj4ksKXdeqVFmH8K+6KELq9yAnpHqW6PoVE7xvk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCoreBluetooth.framework/Modules/CrowdConnectedCoreBluetooth.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -390,11 +390,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			RHvAaBvoX39Lp6Yetl3M3BEQwr0=
+			eYSp7+awvdoPxXuZLiPNVL+gNYg=
 			</data>
 			<key>hash2</key>
 			<data>
-			De9gjHM2mYDTX5N8x2uJb3QgyLAvQJ4GHn6QTr9tsTY=
+			6ndLJHmFbJc1M7Ojgb1zJzp9XQ5sxE4Xa/7QHnNIMgU=
 			</data>
 		</dict>
 	</dict>

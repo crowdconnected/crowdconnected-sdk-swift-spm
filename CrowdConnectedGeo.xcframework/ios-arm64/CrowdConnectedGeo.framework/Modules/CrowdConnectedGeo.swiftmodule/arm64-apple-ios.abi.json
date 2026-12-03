@@ -415,119 +415,119 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Helpers\/LocationUpdatesHandler.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Helpers\/LocationUpdatesHandler.swift",
       "kind": "FloatLiteral",
       "offset": 340,
       "length": 3,
       "value": "0.9"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/SurfacesProvider.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/SurfacesProvider.swift",
       "kind": "Array",
       "offset": 662,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Helpers\/SequentialDataProcessor.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Helpers\/SequentialDataProcessor.swift",
       "kind": "IntegerLiteral",
       "offset": 179,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "FloatLiteral",
       "offset": 851,
       "length": 4,
       "value": "60.0"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "IntegerLiteral",
       "offset": 919,
       "length": 3,
       "value": "300"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "IntegerLiteral",
       "offset": 984,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "IntegerLiteral",
       "offset": 1242,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "BooleanLiteral",
       "offset": 2124,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "BooleanLiteral",
       "offset": 2854,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "BooleanLiteral",
       "offset": 2953,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "BooleanLiteral",
       "offset": 2996,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "StringLiteral",
       "offset": 3153,
       "length": 122,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "StringLiteral",
       "offset": 3181,
       "length": 5,
       "value": "\" Start monitoring Geo locations at an interval of \""
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "StringLiteral",
       "offset": 3266,
       "length": 7,
       "value": "\" seconds\""
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "StringLiteral",
       "offset": 3363,
       "length": 59,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "StringLiteral",
       "offset": 3391,
       "length": 4,
       "value": "\" Stop monitoring Geo locations\""
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedGeo\/CrowdConnectedGeo\/Observer\/LocationObserver.swift",
       "kind": "BooleanLiteral",
       "offset": 3033,
       "length": 5,

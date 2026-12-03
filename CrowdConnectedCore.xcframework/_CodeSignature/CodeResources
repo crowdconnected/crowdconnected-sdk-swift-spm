@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/CrowdConnectedCore.framework/CrowdConnectedCore</key>
 		<data>
-		gslCsZ73Lp6D3cfh0bZYhaSdomQ=
+		Xqisl7WVyc5bhT5eDXkxuT7JGR0=
 		</data>
 		<key>ios-arm64/CrowdConnectedCore.framework/Headers/CrowdConnectedCore-Swift.h</key>
 		<data>
@@ -18,11 +18,11 @@
 		</data>
 		<key>ios-arm64/CrowdConnectedCore.framework/Info.plist</key>
 		<data>
-		UroezD8oSw+KVxovZL9g2uNxwBs=
+		D+3wavfWjW4HiDsupnn+qMDMvTs=
 		</data>
 		<key>ios-arm64/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		NUz61b8YHo5nKzcKRW3VzzhBFK8=
+		r7/5NLNbB0oEI27TNP7fKRNKPl8=
 		</data>
 		<key>ios-arm64/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>ios-arm64/CrowdConnectedCore.framework/_CodeSignature/CodeResources</key>
 		<data>
-		4iF2pLJNBYGAvICnw9CnFg+48og=
+		keONo4BJs5EbQWJFV4Vdxz8uJmk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/CrowdConnectedCore</key>
 		<data>
-		5dsKHP+k4IlS75Y3Ht6ilSQ8RY0=
+		sKy/H40p2HHsAtNnwkFcrC6oQTQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Headers/CrowdConnectedCore-Swift.h</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Info.plist</key>
 		<data>
-		F+uHpp5ctFOT3RwNHcXDxtxFvSM=
+		AQSQl/YeobrOGWGSRqW+P6DEf7s=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		NUz61b8YHo5nKzcKRW3VzzhBFK8=
+		r7/5NLNbB0oEI27TNP7fKRNKPl8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		NUz61b8YHo5nKzcKRW3VzzhBFK8=
+		r7/5NLNbB0oEI27TNP7fKRNKPl8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/_CodeSignature/CodeResources</key>
 		<data>
-		1ukIebSMFvF3XmtA7ZIXDAQme54=
+		swE1GcEL6+96j2KARiU10asxfAY=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -115,11 +115,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			gslCsZ73Lp6D3cfh0bZYhaSdomQ=
+			Xqisl7WVyc5bhT5eDXkxuT7JGR0=
 			</data>
 			<key>hash2</key>
 			<data>
-			Zk1asoyRl5yMkDDKMfAumFX+q03ODCjevBszlIlxh5w=
+			iF512qS7c3KIfOMQAUu0YOxG4IWEzzcX+XnGSvDETDI=
 			</data>
 		</dict>
 		<key>ios-arm64/CrowdConnectedCore.framework/Headers/CrowdConnectedCore-Swift.h</key>
@@ -148,22 +148,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			UroezD8oSw+KVxovZL9g2uNxwBs=
+			D+3wavfWjW4HiDsupnn+qMDMvTs=
 			</data>
 			<key>hash2</key>
 			<data>
-			jfs9FA+nZwAVANLI/DU7AVuQw5BCJZcGtfpM/p41soA=
+			pwrP7w90smb0I+M40cLYwBSaMcDKzswXmF5YNwnneMc=
 			</data>
 		</dict>
 		<key>ios-arm64/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			NUz61b8YHo5nKzcKRW3VzzhBFK8=
+			r7/5NLNbB0oEI27TNP7fKRNKPl8=
 			</data>
 			<key>hash2</key>
 			<data>
-			Ma4UpbbOiGvUs6IKU6JJ3dAQiFyYn9ToegxIUJdWenc=
+			0DwDxZqG2Sz27cC0v/2W/erfdZhI+IC1dwlYQ3Rggcc=
 			</data>
 		</dict>
 		<key>ios-arm64/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -225,22 +225,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			4iF2pLJNBYGAvICnw9CnFg+48og=
+			keONo4BJs5EbQWJFV4Vdxz8uJmk=
 			</data>
 			<key>hash2</key>
 			<data>
-			eh4JWrC2BlQtmaCAyLBFDQ2v6R5Isys55sim6Osmcw0=
+			h2YmCJYezjbDIfbjTpREUQHWTpLkfWPxUFG/Ruj4ejY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/CrowdConnectedCore</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			5dsKHP+k4IlS75Y3Ht6ilSQ8RY0=
+			sKy/H40p2HHsAtNnwkFcrC6oQTQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			+LLjTsHTvVwdrwMLIl4d8WBfIuIVE6jI29/h6Bb/FXE=
+			UXlkc76zzDYFRbERzFDVP/eG+2/yNdbYN5epWtyNbQY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Headers/CrowdConnectedCore-Swift.h</key>
@@ -269,22 +269,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			F+uHpp5ctFOT3RwNHcXDxtxFvSM=
+			AQSQl/YeobrOGWGSRqW+P6DEf7s=
 			</data>
 			<key>hash2</key>
 			<data>
-			Gdy6RMhFcVEQIcm1F0bEcoTiIgL5v2WMjUnEOU/SRhM=
+			AjOEEKbQ4+hW5/jKirOH5w40zSyPC8KTI1fNMl13TFY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			NUz61b8YHo5nKzcKRW3VzzhBFK8=
+			r7/5NLNbB0oEI27TNP7fKRNKPl8=
 			</data>
 			<key>hash2</key>
 			<data>
-			Ma4UpbbOiGvUs6IKU6JJ3dAQiFyYn9ToegxIUJdWenc=
+			0DwDxZqG2Sz27cC0v/2W/erfdZhI+IC1dwlYQ3Rggcc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -324,11 +324,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			NUz61b8YHo5nKzcKRW3VzzhBFK8=
+			r7/5NLNbB0oEI27TNP7fKRNKPl8=
 			</data>
 			<key>hash2</key>
 			<data>
-			Ma4UpbbOiGvUs6IKU6JJ3dAQiFyYn9ToegxIUJdWenc=
+			0DwDxZqG2Sz27cC0v/2W/erfdZhI+IC1dwlYQ3Rggcc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedCore.framework/Modules/CrowdConnectedCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -390,11 +390,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			1ukIebSMFvF3XmtA7ZIXDAQme54=
+			swE1GcEL6+96j2KARiU10asxfAY=
 			</data>
 			<key>hash2</key>
 			<data>
-			BMWfDTFdPJPze1rYKhcN1Qupzj8H/FQkgVpd3+MMiEU=
+			N2NCwHQHwAr+RziwbzqALhZd1g48kGbaSJjJXdW7V9M=
 			</data>
 		</dict>
 	</dict>

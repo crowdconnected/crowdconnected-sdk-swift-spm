@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/CrowdConnectedIPS.framework/CrowdConnectedIPS</key>
 		<data>
-		I8RDfPOC6JYFt7TpQSCjjXT09oY=
+		DgO37BThPqIbbONwX6wOoj6hKqE=
 		</data>
 		<key>ios-arm64/CrowdConnectedIPS.framework/Headers/CrowdConnectedIPS-Swift.h</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>ios-arm64/CrowdConnectedIPS.framework/Modules/CrowdConnectedIPS.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		bxb5dbtAaFEyUJHvzPxSlGFun6k=
+		TUy/iHBFdcUb2IRsbNaW2hOnpGc=
 		</data>
 		<key>ios-arm64/CrowdConnectedIPS.framework/Modules/CrowdConnectedIPS.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>ios-arm64/CrowdConnectedIPS.framework/_CodeSignature/CodeResources</key>
 		<data>
-		UmTh6iRIAf5/KbfAlyWRIRbrjBE=
+		vapXHC/0LPpEg8kpniemxE5PsNI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/CrowdConnectedIPS</key>
 		<data>
-		y/GtqVtCmzEobGtQg1RdgasPVi4=
+		rkvGbKEjsKxnjYMfN5ESTK5q6h0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/Headers/CrowdConnectedIPS-Swift.h</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/Modules/CrowdConnectedIPS.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		bxb5dbtAaFEyUJHvzPxSlGFun6k=
+		TUy/iHBFdcUb2IRsbNaW2hOnpGc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/Modules/CrowdConnectedIPS.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/Modules/CrowdConnectedIPS.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		bxb5dbtAaFEyUJHvzPxSlGFun6k=
+		TUy/iHBFdcUb2IRsbNaW2hOnpGc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/Modules/CrowdConnectedIPS.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/_CodeSignature/CodeResources</key>
 		<data>
-		YWhPqiE9re9vllJhbBmSNdna6+c=
+		fQQW3K2APxgMEWaKupwmZ1LKmTY=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -115,11 +115,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			I8RDfPOC6JYFt7TpQSCjjXT09oY=
+			DgO37BThPqIbbONwX6wOoj6hKqE=
 			</data>
 			<key>hash2</key>
 			<data>
-			+K5tZEdFSXH04z/fJB8dUIEl7LrbMU+YniCVLLpk2JU=
+			c9fqxEURECRqm2uipCiwMjlRn3IgODr3Z6EqTobpQLY=
 			</data>
 		</dict>
 		<key>ios-arm64/CrowdConnectedIPS.framework/Headers/CrowdConnectedIPS-Swift.h</key>
@@ -159,11 +159,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			bxb5dbtAaFEyUJHvzPxSlGFun6k=
+			TUy/iHBFdcUb2IRsbNaW2hOnpGc=
 			</data>
 			<key>hash2</key>
 			<data>
-			CvWr+4Wx7RCrFxKBHfXzGMT+x74ST6c920maz2AYVKA=
+			B2SMawGDZbt6fssoQCH5xKZ0lmWe7jNzsnVTYcRyEMY=
 			</data>
 		</dict>
 		<key>ios-arm64/CrowdConnectedIPS.framework/Modules/CrowdConnectedIPS.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -225,22 +225,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			UmTh6iRIAf5/KbfAlyWRIRbrjBE=
+			vapXHC/0LPpEg8kpniemxE5PsNI=
 			</data>
 			<key>hash2</key>
 			<data>
-			RprAcNDmQQiMIuKQ4Q0GRcXRhtPclh1uL6bdqjP8BOI=
+			OaQhvshywIvq/gS+3ZkbN96ksrA4AXzE50TXEIkdw6g=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/CrowdConnectedIPS</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			y/GtqVtCmzEobGtQg1RdgasPVi4=
+			rkvGbKEjsKxnjYMfN5ESTK5q6h0=
 			</data>
 			<key>hash2</key>
 			<data>
-			OldSYaGAYS+V7iheI/xq+nqnasLU21+pCuYbjBBHYo8=
+			/2wpOfYw6DXAsYJL1V4Y/9XSozMRqe8MfAVe0rFLiCQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/Headers/CrowdConnectedIPS-Swift.h</key>
@@ -280,11 +280,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			bxb5dbtAaFEyUJHvzPxSlGFun6k=
+			TUy/iHBFdcUb2IRsbNaW2hOnpGc=
 			</data>
 			<key>hash2</key>
 			<data>
-			CvWr+4Wx7RCrFxKBHfXzGMT+x74ST6c920maz2AYVKA=
+			B2SMawGDZbt6fssoQCH5xKZ0lmWe7jNzsnVTYcRyEMY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/Modules/CrowdConnectedIPS.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -324,11 +324,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			bxb5dbtAaFEyUJHvzPxSlGFun6k=
+			TUy/iHBFdcUb2IRsbNaW2hOnpGc=
 			</data>
 			<key>hash2</key>
 			<data>
-			CvWr+4Wx7RCrFxKBHfXzGMT+x74ST6c920maz2AYVKA=
+			B2SMawGDZbt6fssoQCH5xKZ0lmWe7jNzsnVTYcRyEMY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedIPS.framework/Modules/CrowdConnectedIPS.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -390,11 +390,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YWhPqiE9re9vllJhbBmSNdna6+c=
+			fQQW3K2APxgMEWaKupwmZ1LKmTY=
 			</data>
 			<key>hash2</key>
 			<data>
-			Exd5KelKbBb61PJ6IsAwm7wtfg19ZOrkKZFqSDrH+6U=
+			90u3Gk6dkcxT2smPsuMCU89Drx2XZy5ltyi9VQI8t3U=
 			</data>
 		</dict>
 	</dict>

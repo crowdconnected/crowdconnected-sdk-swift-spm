@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/CrowdConnectedCoreBluetooth.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		3W8vrTeQMxJil1ddc3ccDIVYfGg=
+		cQtI7nFJ/zUz8e7gY9cYPiSHgrk=
 		</data>
 		<key>Modules/CrowdConnectedCoreBluetooth.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/CrowdConnectedCoreBluetooth.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		3W8vrTeQMxJil1ddc3ccDIVYfGg=
+		cQtI7nFJ/zUz8e7gY9cYPiSHgrk=
 		</data>
 		<key>Modules/CrowdConnectedCoreBluetooth.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -77,7 +77,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9SYXjBiS5hajJYqJyo5QA9odcseGVL9CPLfezfeauI4=
+			iRGbkj4ksKXdeqVFmH8K+6KELq9yAnpHqW6PoVE7xvk=
 			</data>
 		</dict>
 		<key>Modules/CrowdConnectedCoreBluetooth.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -105,7 +105,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9SYXjBiS5hajJYqJyo5QA9odcseGVL9CPLfezfeauI4=
+			iRGbkj4ksKXdeqVFmH8K+6KELq9yAnpHqW6PoVE7xvk=
 			</data>
 		</dict>
 		<key>Modules/CrowdConnectedCoreBluetooth.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>

@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/CrowdConnectedGeo.framework/CrowdConnectedGeo</key>
 		<data>
-		C7kSiZGID7b+Dgyfo6eWNa7fHPg=
+		2DuDwS/OuY50/Kalqd3BqTj7/84=
 		</data>
 		<key>ios-arm64/CrowdConnectedGeo.framework/Headers/CrowdConnectedGeo-Swift.h</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>ios-arm64/CrowdConnectedGeo.framework/Modules/CrowdConnectedGeo.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		qzwfxIjxBU6rJD0JSUmQpiJFxXI=
+		7aXpv4RFCVtorfY1mBoEYg/UIgQ=
 		</data>
 		<key>ios-arm64/CrowdConnectedGeo.framework/Modules/CrowdConnectedGeo.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>ios-arm64/CrowdConnectedGeo.framework/_CodeSignature/CodeResources</key>
 		<data>
-		J42L91CtYSkGqq4s4WJj3Dshos4=
+		P4n5hvDWqPF5PUYZhpyLirWB58M=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/CrowdConnectedGeo</key>
 		<data>
-		57y14mdeSo4EnbzD/NImqvZVq/o=
+		S2rTaJandXXskJTkQkt7mTtxRoQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/Headers/CrowdConnectedGeo-Swift.h</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/Modules/CrowdConnectedGeo.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		qzwfxIjxBU6rJD0JSUmQpiJFxXI=
+		7aXpv4RFCVtorfY1mBoEYg/UIgQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/Modules/CrowdConnectedGeo.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/Modules/CrowdConnectedGeo.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		qzwfxIjxBU6rJD0JSUmQpiJFxXI=
+		7aXpv4RFCVtorfY1mBoEYg/UIgQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/Modules/CrowdConnectedGeo.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/_CodeSignature/CodeResources</key>
 		<data>
-		9ryk/WPRaXLYnUiMf/YOcGpMeAc=
+		qrlEDahm4zW+PmXHlPpEqLtEp+g=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -115,11 +115,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			C7kSiZGID7b+Dgyfo6eWNa7fHPg=
+			2DuDwS/OuY50/Kalqd3BqTj7/84=
 			</data>
 			<key>hash2</key>
 			<data>
-			zpxYxEWQ5GLTaF3c17Ue93qwgL4uTvu55MwgG/NKQAY=
+			24R8VAWXQrQtxuWg8wv37JQ6IE7oncziqD+NAPG8EtA=
 			</data>
 		</dict>
 		<key>ios-arm64/CrowdConnectedGeo.framework/Headers/CrowdConnectedGeo-Swift.h</key>
@@ -159,11 +159,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qzwfxIjxBU6rJD0JSUmQpiJFxXI=
+			7aXpv4RFCVtorfY1mBoEYg/UIgQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			PKuoZZ4PgePvNrH4UD9Lbb4ROq34Q5FPUlQBtOc7Tgc=
+			mlb06dAMJLecWDj160Jkmtmv5YHWYNAV51mFkbZw2ww=
 			</data>
 		</dict>
 		<key>ios-arm64/CrowdConnectedGeo.framework/Modules/CrowdConnectedGeo.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -225,22 +225,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			J42L91CtYSkGqq4s4WJj3Dshos4=
+			P4n5hvDWqPF5PUYZhpyLirWB58M=
 			</data>
 			<key>hash2</key>
 			<data>
-			hIVsfExKRlLeSihgSwx0aREHr02yIuB1xCB3M1jlPcQ=
+			q9sDX/Ed7xji4VX1NUvGn57N86pMw2Jmp13+4BxTfkY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/CrowdConnectedGeo</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			57y14mdeSo4EnbzD/NImqvZVq/o=
+			S2rTaJandXXskJTkQkt7mTtxRoQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			AV8TVP/7IC3+s08kT0udmFGunn9QhFqLYBPxN6mbAdI=
+			MxDarolUUjkGhAKj6QcCqOabogWsQFsJMIEE34YWk38=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/Headers/CrowdConnectedGeo-Swift.h</key>
@@ -280,11 +280,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qzwfxIjxBU6rJD0JSUmQpiJFxXI=
+			7aXpv4RFCVtorfY1mBoEYg/UIgQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			PKuoZZ4PgePvNrH4UD9Lbb4ROq34Q5FPUlQBtOc7Tgc=
+			mlb06dAMJLecWDj160Jkmtmv5YHWYNAV51mFkbZw2ww=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/Modules/CrowdConnectedGeo.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -324,11 +324,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qzwfxIjxBU6rJD0JSUmQpiJFxXI=
+			7aXpv4RFCVtorfY1mBoEYg/UIgQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			PKuoZZ4PgePvNrH4UD9Lbb4ROq34Q5FPUlQBtOc7Tgc=
+			mlb06dAMJLecWDj160Jkmtmv5YHWYNAV51mFkbZw2ww=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CrowdConnectedGeo.framework/Modules/CrowdConnectedGeo.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -390,11 +390,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			9ryk/WPRaXLYnUiMf/YOcGpMeAc=
+			qrlEDahm4zW+PmXHlPpEqLtEp+g=
 			</data>
 			<key>hash2</key>
 			<data>
-			+UjFYp4PB/QNxhL1byQzpTlWX6iLXyzEDSxgsMHUKYk=
+			bKymE1DxW+67XRIrEAcJYIzJWRpjcSUos8TO89U/q7o=
 			</data>
 		</dict>
 	</dict>

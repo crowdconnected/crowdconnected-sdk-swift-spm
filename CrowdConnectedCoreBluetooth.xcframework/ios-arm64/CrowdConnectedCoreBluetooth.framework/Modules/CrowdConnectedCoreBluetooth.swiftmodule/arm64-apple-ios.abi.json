@@ -223,70 +223,70 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
       "kind": "StringLiteral",
       "offset": 425,
       "length": 39,
       "value": "\"CrowdConnected.Eddystone.ScannerQueue\""
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
       "kind": "StringLiteral",
       "offset": 511,
       "length": 6,
       "value": "\"FEAA\""
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
       "kind": "BooleanLiteral",
       "offset": 785,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
       "kind": "BooleanLiteral",
       "offset": 827,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
       "kind": "BooleanLiteral",
       "offset": 885,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Scanner\/BeaconScanner.swift",
       "kind": "Array",
       "offset": 931,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Models\/EddystoneBeaconInfo.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Models\/EddystoneBeaconInfo.swift",
       "kind": "IntegerLiteral",
       "offset": 339,
       "length": 4,
       "value": "0x00"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Models\/EddystoneBeaconInfo.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Models\/EddystoneBeaconInfo.swift",
       "kind": "IntegerLiteral",
       "offset": 392,
       "length": 4,
       "value": "0x10"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Models\/EddystoneBeaconInfo.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Models\/EddystoneBeaconInfo.swift",
       "kind": "IntegerLiteral",
       "offset": 445,
       "length": 4,
       "value": "0x20"
     },
     {
-      "filePath": "\/Users\/kin\/atlassian-bitbucket-pipelines-runner\/temp\/runner2\/7432f55d-b6b9-576b-8030-00b6606d68d9\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Models\/EddystoneBeaconInfo.swift",
+      "filePath": "\/Users\/kin\/runner-v7\/temp\/runner1\/151faf42-8781-5025-a2d6-765a3c6f117e\/build\/CrowdConnectedCoreBluetooth\/CrowdConnectedCoreBluetooth\/Models\/EddystoneBeaconInfo.swift",
       "kind": "IntegerLiteral",
       "offset": 498,
       "length": 4,
